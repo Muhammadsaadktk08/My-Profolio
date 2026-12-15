@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Saad </title>
+  <style>
+    :root {
+      --bg: #070d19;
+      --panel: #0f172a;
+      --panel-alt: #162033;
+      --ink: #f1f5f9;
+      --ink-soft: #94a3b8;
+      --cyan: #22d3ee;
+      --indigo: #818cf8;
+      --line: rgba(148, 163, 184, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(34, 211, 238, 0.14), transparent 34%),
+        radial-gradient(circle at 88% 12%, rgba(129, 140, 248, 0.14), transparent 34%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(12px);
+      background: rgba(7, 13, 25, 0.84);
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1rem;
+      background: linear-gradient(90deg, var(--cyan), var(--indigo));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .links a {
+      color: var(--ink-soft);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.2s ease;
+    }
+
+    .links a:hover {
+      color: var(--cyan);
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+    }
+
+    .hero {
+      background: linear-gradient(140deg, var(--panel-alt), var(--panel));
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 2.2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      color: var(--cyan);
+      background: rgba(34, 211, 238, 0.12);
+      border: 1px solid rgba(34, 211, 238, 0.25);
+      margin-bottom: 0.9rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      margin-bottom: 0.65rem;
+    }
+
+    .hero p {
+      color: var(--ink-soft);
+      max-width: 70ch;
+    }
+
+    section {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.6rem;
+      margin-bottom: 1.25rem;
+    }
+
+    section h2 {
+      font-size: 1.2rem;
+      color: var(--cyan);
+      margin-bottom: 0.9rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .box {
+      background: var(--panel-alt);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+
+    .box h3 {
+      font-size: 1rem;
+      margin-bottom: 0.45rem;
+      color: var(--ink);
+    }
+
+    ul {
+      padding-left: 1.2rem;
+      color: var(--ink-soft);
+    }
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+
+    p {
+      color: var(--ink-soft);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.75rem 1rem;
+      color: var(--ink-soft);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo"></div>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#worshops">Workshops</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="hero">
+      
+      <h1>Hi, I'm Muhammad Saad </h1>
+      <p>
+        I am an Electrical Engineering student at the Institute of Space Technology (IST).I am a very optimistic man.Passionate about <strong>UAVs and autonomous vehicles</strong>, combining engineering
+        fundamentals with practical knowledge of system software, network communication, and
+        cybersecurity  to build dependable,connected systems
+   
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Educational Background</h2>
+      <ul>
+        <li><strong>B.S. Electrical Engineering</strong> — Institute of Space Technology (IST) (Fall 2026 – Present)</li>
+        <li><strong>HSSC</strong> — PAEC Model College Niolore Islamabad (24-26)</li>
+        <li><strong> SSC</strong> — PAEC Model College Nilore Islamabad (22-24)</li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills &amp; Interests</h2>
+      <div class="grid">
+        <div class="box">
+          <h3>UAVs, Autonomous Vehicles &amp; Python</h3>
+          <ul>
+            <li>Python scripting for data processing, sensor logging, and automated workflows in UAV and autonomous vehicle systems</li>
+            <li>Edge, fog, and cloud computing concepts for responsive control and telemetry</li>
+            <li>System software, operating systems (including Robot Operating Systems and smart vehicle platforms), and system utilities</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>GitHub, Networks &amp; Security</h3>
+          <ul>
+            <li>Collaborative version control on Git and GitHub (branches, pull requests, and project tracking)</li>
+            <li>Data communication, packet switching, TCP/UDP, IP/DNS, and wireless/satellite links (WPAN, WLAN, WWAN, LEO)</li>
+            <li>Application software, web browsers, and digital security (phishing awareness, malware protection, and HTTPS)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <section id="workshops">
+      <h2>Workshops Attended</h2>
+      <ul>
+        <li><strong>Python for Automation &amp; Telemetry:</strong> Workshop on scripting data processing, sensor logging, and control workflows for UAV and autonomous vehicle testing.</li>
+        <li><strong> GitHub Collaborative Workflows:</strong> Hands-on session covering version control, branching, pull requests, and project tracking for team engineering projects.</li>
+        <li><strong>UAVs &amp; Autonomous Vehicles Fundamentals:</strong> Technical workshop exploring flight/navigation concepts, sensor integration, and reliable communication across connected systems.</li>
+      </ul>
+    </section>
+  
+
+
+    <section id="projects">
+      <h2>Projects &amp; Achievements</h2>
+      <ul>
+        <li><strong>Theft Alarm : </strong>Grade 10 : 1st Position</li>
+        <li><strong>Chemistry Model : </strong>Grade 11 : 2nd Position</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Information</h2>
+      <div class="grid">
+        <div class="box">
+          <h3>Email</h3>
+          <p>[muhammadsaadktk73@gmail.com]</p>
+        </div>
+        <div class="box">
+          <h3>GitHub</h3>
+          <p>https://github.com/Muhammadsaadktk08</p>
+        </div>
+        <div class="box">
+          <h3>Campus</h3>
+          <p>IST,Islamabad,Pakistan</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+     Portfolio of Muhammad Saad
+  </footer>
+</body>
+</html>
